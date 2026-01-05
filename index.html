@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TE EXALTAMOS | Tonos Musicales</title>
+  <link rel="stylesheet" href="exaltamos.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#c9a24d">
+
+</head>
+
+<body class="attention-grabber">
+
+<main class="main-container">
+  <div class="purchase-panel">
+
+    <header class="header">
+      <h2>TE EXALTAMOS</h2>
+      <h3>Listado de canciones por tonos</h3>
+    </header>
+
+    <div class="search-container">
+      <input type="text" id="perfume-search" placeholder="Escribe el nombre de una canción...">
+      <div id="search-results" class="hidden"></div>
+      <h5 class="panel-title">Selecciona un tono mayor o menor</h5>
+    </div>
+
+    <!-- ===================== -->
+    <!-- STEP 1 -->
+    <!-- ===================== -->
+    <div id="step-1" class="step">
+
+      <h3 class="step-subtitle">Tonos Mayores</h3>
+
+      <div class="brand-item" data-brand="do mayor">
+        <span class="music-note">𝄞</span>
+        <h3>Do Mayor</h3>
+      </div>
+
+      <div class="brand-item" data-brand="re mayor">
+        <span class="music-note">𝄞</span>
+        <h3>Re Mayor</h3>
+      </div>
+
+      <div class="brand-item" data-brand="mi mayor">
+        <span class="music-note">𝄞</span>
+        <h3>Mi Mayor</h3>
+      </div>
+
+      <div class="brand-item" data-brand="fa mayor">
+        <span class="music-note">𝄞</span>
+        <h3>Fa Mayor</h3>
+      </div>
+
+      <div class="brand-item" data-brand="sol mayor">
+        <span class="music-note">𝄞</span>
+        <h3>Sol Mayor</h3>
+      </div>
+
+      <div class="brand-item" data-brand="la mayor">
+        <span class="music-note">𝄞</span>
+        <h3>La Mayor</h3>
+      </div>
+
+      <div class="brand-item" data-brand="si mayor">
+        <span class="music-note">𝄞</span>
+        <h3>Si Mayor</h3>
+      </div>
+
+      <h3 class="step-subtitle">Tonos Menores</h3>
+
+      <div class="brand-item" data-brand="do menor">
+        <span class="music-note">♫</span>
+        <h3>Do menor</h3>
+      </div>
+
+      <div class="brand-item" data-brand="re menor">
+        <span class="music-note">♫</span>
+        <h3>Re menor</h3>
+      </div>
+
+      <div class="brand-item" data-brand="mi menor">
+        <span class="music-note">♫</span>
+        <h3>Mi menor</h3>
+      </div> 
+
+      <div class="brand-item" data-brand="fa menor">
+        <span class="music-note">♫</span>
+        <h3>Fa menor</h3>
+      </div>
+
+      <div class="brand-item" data-brand="sol menor">
+        <span class="music-note">♫</span>
+        <h3>Sol menor</h3>
+      </div>
+
+       <div class="brand-item" data-brand="la menor">
+        <span class="music-note">♫</span>
+        <h3>La menor</h3>
+      </div>
+
+      <div class="brand-item" data-brand="si menor">
+        <span class="music-note">♫</span>
+        <h3>Si menor</h3>
+      </div>
+    </div>
+
+    <button class="back-btn">INICIO</button>
+
+   <!-- MODAL -->
+<div id="step-2" class="modal hidden">
+  <div class="modal-content">
+    <h3 class="step-subtitle">Lista del tono seleccionado</h3>
+
+    <ul id="perfume-list" class="dynamic-list"></ul>
+
+    <button class="back-btn">Cerrar</button>
+  </div>
+</div>
+
+
+  </div>
+</main>
+<footer class="app-footer">
+  <p>
+    <span class="footer-icon">𝄞</span>
+    Diseño <strong>Jhon Dainer Ariasoftware </strong> · 2026
+  </p>
+</footer>
+
+
+<script src="exaltamos.js"></script>
+</body>
+</html>
